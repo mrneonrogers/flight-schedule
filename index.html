@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flight Schedule</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>✈️ Flight Schedule</h1>
+
+<!-- Add Flight Form -->
+<div class="form-container">
+    <input type="text" id="flightNo" placeholder="Flight Number">
+    <input type="text" id="from" placeholder="From">
+    <input type="text" id="to" placeholder="To">
+    <input type="date" id="date">
+    <input type="time" id="time">
+    <input type="text" id="status" placeholder="Status">
+    <button onclick="addFlight()">Add Flight</button>
+</div>
+
+<!-- Flight Table -->
+<table>
+    <thead>
+        <tr>
+            <th>Flight No</th>
+            <th>From</th>
+            <th>To</th>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody id="flightTable"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
